@@ -1,6 +1,7 @@
 # Pomodoro Timer
 
-A modern, feature-rich Pomodoro timer built with React and Tailwind CSS.
+A modern 
+Pomodoro timer built with React and Tailwind CSS.
 
 ## Features
 - Customizable work and break durations
